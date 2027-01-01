@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library Lending</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Library Lending</h1>
+  </header>
+  <main>
+    <p class="note">Practice app. Use made-up names and numbers only.</p>
+    <p id="message" role="status"></p>
+    <section>
+      <h2>Lend a book</h2>
+      <form id="loan-form">
+        <label>Member <input name="member" required></label>
+        <label>Book <select name="title" id="title"></select></label>
+        <button>Lend</button>
+      </form>
+    </section>
+    <section>
+      <h2>Lent now</h2>
+      <ul id="loans"></ul>
+    </section>
+    <section>
+      <h2>Books</h2>
+      <form id="book-form">
+        <label>Title <input name="title" required></label>
+        <label>Copies <input name="copies" type="number" value="1" required></label>
+        <button>Add book</button>
+      </form>
+      <ul id="books"></ul>
+    </section>
+  </main>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/lending.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
